@@ -1,0 +1,13 @@
+function orderNow(productName){
+
+  conts phone = '919575345906';
+
+  const message =
+   `Hello, I want to order ${productName}`;
+
+  const url =
+   `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+  window.open(url,'_blank');
+
+}
